@@ -1,0 +1,6 @@
+*.csv
+*.npz
+*.parquet
+qlib_bin/
+marcap/
+__pycache__/

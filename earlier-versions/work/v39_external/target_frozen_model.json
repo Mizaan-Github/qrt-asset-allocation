@@ -1,0 +1,35 @@
+{
+  "feature_names": [
+    "scaled_RET1",
+    "scaled_factor_next",
+    "group1",
+    "group2",
+    "group3",
+    "group4"
+  ],
+  "coefficients": [
+    0.08951508386401447,
+    1.097192180344776,
+    -0.00879366333367281,
+    0.07047395269899022,
+    0.028762550994713972,
+    0.04370670722291469
+  ],
+  "intercept": 0.0,
+  "probability": "expit(X @ coefficients)",
+  "threshold": 0.5,
+  "decision": "strictly greater than threshold",
+  "training_rows": 92776,
+  "training_chains": [
+    1,
+    6,
+    7,
+    10
+  ],
+  "policy_sha256": "e12544593a2a6e4d2871126c202a7a820f0089ceae7e0a7c5bffadf00531f2e8",
+  "training_features_sha256": "39d5067a856782d0c84d685c06e89ea4582b9d50102419d9c9d7715d4836836a",
+  "factor_returns_sha256": "fb8a7b735cb299d44518c610d8613b42aec1210f982adbe7e299fdbebcc7861c",
+  "calendar_sha256": "6e05144f6cca0803e10617809b70400eff0f8ba570fbbed35340d6df2d58e4fe",
+  "iterations": 10,
+  "frozen_before_dev_final_labels": true
+}
